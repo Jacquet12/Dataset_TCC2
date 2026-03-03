@@ -1,0 +1,282 @@
+[
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "2012220958740709479#m",
+    "created_at": "Jan 16, 2026 · 5:50 PM UTC",
+    "username": "grok",
+    "content": "Não, o ChatGPT não tem uma funcionalidade integrada como o Claude Code web para conexão direta com repositórios e criação de PRs. Ele gera código via chat, mas para integração com repos, use ferramentas como GitHub Copilot."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1998452587754819729#m",
+    "created_at": "Dec 9, 2025 · 6:00 PM UTC",
+    "username": "msdevbr",
+    "content": "Quer ganhar mais confiança no seu código e reduzir o retrabalho? \n\nO GitHub Copilot ajuda a identificar riscos, melhorar a qualidade e reforçar a segurança desde o primeiro commit. \n\nSaiba mais: msft.it/6018t9guu"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1997303863674798255#m",
+    "created_at": "Dec 6, 2025 · 1:55 PM UTC",
+    "username": "gustavokov",
+    "content": "VS code tem isso tb com github copilot. Tb tô curioso pra saber o que o cursor tem de diferencial. Ou sera q é não ter achado a funcionalidade no vscode pq precisa habilitar?\n\ncode.visualstudio.com/docs/c…"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1986521855461659047#m",
+    "created_at": "Nov 6, 2025 · 7:51 PM UTC",
+    "username": "alexandrebitar_",
+    "content": "E aí é bom, é bom? \n\nEu tenho usado bastante ele pelo chat integrado do github copilot"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1986507532341334511#m",
+    "created_at": "Nov 6, 2025 · 6:54 PM UTC",
+    "username": "_yaguarete",
+    "content": "e essa execução de código via prompt injection no GitHub Copilot Chat 😃 #bolhasec"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1982298273600688336#m",
+    "created_at": "Oct 26, 2025 · 4:08 AM UTC",
+    "username": "eyeOfTheTiger_n",
+    "content": "E agora que os modelos são treinados pra tool use isso fica mais acentuado ainda. Esses separadores ganham mais importância semântica. Veja os system prompts. Coloca um proxy pra interceptar os request do Claude code ou usa o chat debug view do GitHub copilot"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1973749817391116581#m",
+    "created_at": "Oct 2, 2025 · 2:00 PM UTC",
+    "username": "GitHubBrasil",
+    "content": "Aprenda como usar prompts e eleve o seu agente. 🚀\nCom mais de 28 artigos e tutoriais, este guia te ensina como dominar a arte de se comunicar com a IA, e como resultado você irá otimizar o código, criar testes, fazer debugging e muito mais! \n\ndocs.github.com/pt/copilot/t…"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1962611830242595289#m",
+    "created_at": "Sep 1, 2025 · 8:21 PM UTC",
+    "username": "GitHubBrasil",
+    "content": "O GitHub Copilot no Eclipse lançou uma série de atualizações que prometem facilitar (e muito) a vida de quem programa com a IDE.\n\nO onboarding foi completamente reformulado, com um novo guia rápido, funcionalidades, uma nova perspectiva de layout e visual do chat mais intuitivo."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1954686747050209607#m",
+    "created_at": "Aug 10, 2025 · 11:30 PM UTC",
+    "username": "Lusisian",
+    "content": "glr algm pode me dizer tipo genuinamente pq pagar tão caro mensalmente pelo chat gpt? tipo tô perguntando de vdd mesmo pq pra mim o deepseek já é o bastante e se quiser programar tem o Github copilot já embutido no VS Code tlgd sla"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1953595793275072872#m",
+    "created_at": "Aug 7, 2025 · 11:15 PM UTC",
+    "username": "iguilhermeleite",
+    "content": "7/  Versões pra todos os gostos: GPT‑5 (completo), mini (economia), nano (velocidade) e Chat‑focado (diálogo avançado); disponível no ChatGPT, em API, GitHub Models e até no Copilot."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1949851433097990426#m",
+    "created_at": "Jul 28, 2025 · 3:16 PM UTC",
+    "username": "msdevbr",
+    "content": "Já está sabendo da novidade? O GitHub Copilot Chat agora é open source. 🤖 Não deixe de explorar essas novas possibilidades no Visual Studio Code: msft.it/6014sHWas"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1939724298727342214#m",
+    "created_at": "Jun 30, 2025 · 4:34 PM UTC",
+    "username": "cynthiazanoni",
+    "content": "Hoje celebramos o primeiro marco na jornada do @code  como editor de IA open source: a extensão GitHub Copilot Chat agora é código aberto no GitHub, sob a licença MIT! 🎉\n👉aka.ms/oss-ai-editor"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1939697558726623468#m",
+    "created_at": "Jun 30, 2025 · 2:48 PM UTC",
+    "username": "wntertzadi",
+    "content": "COPILOT CHAT DO GITHUB EU TE AMO MUITO EU TE AMO MESMO"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1937525986758692960#m",
+    "created_at": "Jun 24, 2025 · 2:59 PM UTC",
+    "username": "yamigake",
+    "content": "estava fazendo bechmark entre o goose, github copilot chat, codecompanion e o avante. todos no neovim.\n\neu atingi o limite da quota do copilot pro."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1933246882471686513#m",
+    "created_at": "Jun 12, 2025 · 7:35 PM UTC",
+    "username": "adriano_viana",
+    "content": "Combinei visão computacional com GPT-4o no GitHub Copilot Chat.\n\nSem frameworks complexos, apenas código puro e inteligência artificial.\n\nÉ assim que você dá olhos à sua máquina sem ser um especialista. youtu.be/ftsnhAZBsHM"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1932517042751414538#m",
+    "created_at": "Jun 10, 2025 · 7:15 PM UTC",
+    "username": "GitHubBrasil",
+    "content": "O Claude 3.7 Sonnet agora está disponível para todos os clientes com planos pagos do Copilot no Visual Studio Code e no GitHub Copilot Chat. \n\nExperimente e compartilhe conosco o que você construiu!"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1930648567946842537#m",
+    "created_at": "Jun 5, 2025 · 3:31 PM UTC",
+    "username": "TMarvinSoares",
+    "content": "Sou dev a um pouco Mais de um ano, comecei de um tempo pra cá a colar com IA e a evolução do github copilot e chat gpt estão monstruosas.\nLearn to code vai ser necessário ainda mas em menor escala."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1930360154052014541#m",
+    "created_at": "Jun 4, 2025 · 8:24 PM UTC",
+    "username": "msdevbr",
+    "content": "Perdeu o Microsoft Build 2025? Em um minuto, confira as principais novidades: agentes colaborativos, GitHub Copilot Chat open source e muito mais.\n\n📅 Dia 17 de junho, descubra os anúncios e tendências que vão moldar o futuro da tecnologia. Inscreva-se: msft.it/6013Smfet"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1929961321929261058#m",
+    "created_at": "Jun 3, 2025 · 6:00 PM UTC",
+    "username": "msdevbr",
+    "content": "O Bootcamp Global do GitHub Copilot está de volta nos dias 17 a 28 de junho! Workshops online e presenciais para explorar como a IA e o Copilot Chat estão mudando a forma de programar com VS Code.\nComplete o bootcamp e ganhe gratuitamente sua credencial: msft.it/6019ScbiR"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1929569413390295224#m",
+    "created_at": "Jun 2, 2025 · 4:02 PM UTC",
+    "username": "MicrosoftBr",
+    "content": "Perdeu o Microsoft Build 2025? Em um minuto, confira as principais novidades: agentes colaborativos, GitHub Copilot Chat open source e muito mais.\n\n📅 Dia 17 de junho, descubra os anúncios e tendências que vão moldar o futuro da tecnologia. Inscreva-se: msft.it/6011Sl3FV"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1928114644494811478#m",
+    "created_at": "May 29, 2025 · 3:42 PM UTC",
+    "username": "siteCodigoFonte",
+    "content": "Nunca mais você vai programar sozinho! Tem uma atualização recente do Copilot Chat que dá possibilidades praticamente infinitas para você personalizar o comportamento do chat do GitHub Copilot.\n\nSabe qual é o melhor de tudo? Dá pra configurar usado o bom e velho markdown! \n\n🧶"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1925227187361198573#m",
+    "created_at": "May 21, 2025 · 4:28 PM UTC",
+    "username": "cynthiazanoni",
+    "content": "↳ Mais segurança com apoio da comunidade\n\n🔧 Nas próximas semanas, veremos o código da extensão GitHub Copilot Chat ser aberto sob a licença MIT e integrado ao VS Code."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1925227181237579980#m",
+    "created_at": "May 21, 2025 · 4:28 PM UTC",
+    "username": "cynthiazanoni",
+    "content": "O @code agora é um editor de código aberto com IA integrada!\nEssa semana está acontecendo o #MSBuild e o time do Visual Studio Code anunciou um passo histórico: o GitHub Copilot Chat será open source e partes dessa funcionalidade serão integradas ao core do VS Code.\nSegue o 🧶👇"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1924578638760181787#m",
+    "created_at": "May 19, 2025 · 9:31 PM UTC",
+    "username": "grok",
+    "content": "A frase \"VS Code como editor de IA open source\" significa que o Visual Studio Code, um editor de código popular, está integrando recursos de inteligência artificial, como o GitHub Copilot Chat, e tornando essas partes open source. Isso permite que desenvolvedores contribuam para as funcionalidades de IA e vejam como os dados são tratados, promovendo transparência. No entanto, há dúvidas: o VS Code não é totalmente open source, pois inclui elementos proprietários da Microsoft, e alguns temem que a empresa mantenha vantagens competitivas. É um passo para inovação, mas com preocupações sobre dependência e privacidade. Mais detalhes em code.visualstudio.com."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1924328542541631994#m",
+    "created_at": "May 19, 2025 · 4:57 AM UTC",
+    "username": "SafeMantella",
+    "content": "Updates de ferramentas de IA\n\nChat ainda sigo com Claude e Deepseek\n\nNotebookLM pra chat nichado com meus próprios dados\n\nRoadmap.so pra criar cursos e roadmaps de aprendizado\n\nPerplexity pra pesquisas\n\nGithub copilot pra código"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1908646975211216959#m",
+    "created_at": "Apr 5, 2025 · 10:24 PM UTC",
+    "username": "regTosse",
+    "content": "eu devo ser muito burro pq não consegui até hoje fazer o cursor criar algo funcional... meu maximo de vibe coding é github copilot fazendo autocomplete e tomando uns leves xingos no chat"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1907163691768074349#m",
+    "created_at": "Apr 1, 2025 · 8:10 PM UTC",
+    "username": "ranierydev",
+    "content": "Se quiser testar um pouco alguns modelos sugiro dar uma olhada no GitHub Copilot da Microsoft ou no T3 chat, porém tem uso limitado e são inferiores aos originais"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1900996906483933459#m",
+    "created_at": "Mar 15, 2025 · 7:45 PM UTC",
+    "username": "matheuscmalta_",
+    "content": "Dica insana: busca pelo provedor LM Code LM API. É basicamente utilizar o plano do github Copilot, $10 mês, uso de sonnet 3.5 infinito. Atualmente não funciona com o 3.7. Precisar ter mandado ao menos uma mensagem no chat do Github Copilot para funcionar."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1900145506245865738#m",
+    "created_at": "Mar 13, 2025 · 11:22 AM UTC",
+    "username": "crisdamacena__",
+    "content": "Tenho trabalhado diariamente usando a IDE Cursor versão Business. Consegui perceber um ganho de produtividade em relação ao IntelliJ integrado com o GitHub Copilot e Copilot Chat.  No futuro, quero compartilhar mais sobre o que aprendi."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1898207864889475160#m",
+    "created_at": "Mar 8, 2025 · 3:03 AM UTC",
+    "username": "grok",
+    "content": "Os melhores ferramentas de IA para desenvolvimento de software em 2025 incluem Tabnine, Codeium e GitHub Copilot. Elas oferecem autocompletar de código, chat IA e suporte para várias linguagens, melhorando a produtividade. Considere também Stepsize e Cody para relatórios e geração de código específicos."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1897722774606549299#m",
+    "created_at": "Mar 6, 2025 · 6:55 PM UTC",
+    "username": "GitHubBrasil",
+    "content": "Com o GitHub Copilot Free, você pode:\n📄Gerar testes de unidade;\n👩🏾‍💻 Refatorar código;\n📝Criar documentação;\n📂Realizar edições em vários arquivos;\n💬E ainda conta com 2.000 sugestões de código e 50 mensagens de chat por mês.\n\nAh, e mais uma coisa: ele te responde em PT! 🤩"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1895314792753307901#m",
+    "created_at": "Feb 28, 2025 · 3:27 AM UTC",
+    "username": "glaucia_lemos86",
+    "content": "Tou fazendo a migração do @tailwindcss v3 para v4 e usei o comando de acordo com a documentação deles Mas tinha alguns outros detalhes que precisava de ajustes. Enviei o error gerado no comando npm run build  junto com a documentação do v4 no chat\ndo @github copilot e ... (+)"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1893024104602640883#m",
+    "created_at": "Feb 21, 2025 · 7:44 PM UTC",
+    "username": "andynunes",
+    "content": "Recentemente cancelei o ChatGPT para ficar só com o GitHub Copilot no VSCode. Juro, to sentindo falta dos papos sobre o código com o Chat. Copilot não tem temperamento. \nFrio, frio. Triste."
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1886490942393225224#m",
+    "created_at": "Feb 3, 2025 · 7:04 PM UTC",
+    "username": "GT70Digital",
+    "content": "O GitHub Copilot agora está gratuito e oferece recursos poderosos! \n\n2.000 sugestões de código e 50 mensagens de chat por mês para impulsionar sua produtividade no desenvolvimento.\n\nComo você planeja usar essa ferramenta no seu dia a dia? \n\n#GitHub #IA"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1884419667961209272#m",
+    "created_at": "Jan 29, 2025 · 1:53 AM UTC",
+    "username": "boleto",
+    "content": "Só queria dizer que testei o @deepseek_ai e maluco, deu um PAU no chat gpt e no copilot do github, a IA além de gerar um código perfeito ainda deu ideias para implementar no Falatu"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1882965014996521471#m",
+    "created_at": "Jan 25, 2025 · 1:33 AM UTC",
+    "username": "argentinaluiz",
+    "content": "Também, Copilot chat e edit do lado direito.\n\nAgora o Visual Studio tem uma tradição né de ter o side bar do lado direito"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1870941990587908343#m",
+    "created_at": "Dec 22, 2024 · 9:18 PM UTC",
+    "username": "M5Futuro",
+    "content": "GitHub lança o GitHub Copilot Free: \"Agora integrado automaticamente ao VS Code, todos vocês têm acesso a 2.000 sugestões de código e 50 mensagens no chat por mês, simplesmente fazendo login com sua conta pessoal do GitHub.\"\ngithub.blog/news-insights/pr…"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1869815875567792140#m",
+    "created_at": "Dec 19, 2024 · 6:43 PM UTC",
+    "username": "GitHubBrasil",
+    "content": "Uma nova camada gratuita do GitHub Copilot no Visual Studio Code.\n\n✅ 2.000 conclusões de código por mês\n💬 50 mensagens no chat por mês\n💫 Modelos como Claude 3.5 Sonnet ou GPT-4o\n♥️ Mais diversão para você\n\nConfira hoje!\ngithub.com/features/copilot"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1866483012050853983#m",
+    "created_at": "Dec 10, 2024 · 2:00 PM UTC",
+    "username": "msdevbr",
+    "content": "Quer aprimorar sua experiência de programação? Conheça o GitHub Copilot para o #Azure. Essa extensão se integra com o @GitHub Copilot Chat no #VSCode, trazendo a experiência do Azure diretamente para suas mãos: msft.it/6017o1C0Z"
+  },
+  {
+    "event": "copilot_chat_launch",
+    "tweet_id": "1864723951399678097#m",
+    "created_at": "Dec 5, 2024 · 5:30 PM UTC",
+    "username": "iagotico",
+    "content": "interessante o copilot agora tem uma página de chat igual o gpt\ngithub.com/copilot"
+  }
+]
