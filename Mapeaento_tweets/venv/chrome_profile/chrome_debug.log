@@ -1,0 +1,931 @@
+[17503:17503:0305/013244.236412:WARNING:ui/ozone/platform/wayland/common/wayland_object.cc:119] Binding to zwp_pointer_gestures_v1 version 1 but version 3 is available.
+[17503:17503:0305/013244.305221:INFO:components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[17503:17503:0305/013244.345380:WARNING:ui/ozone/platform/wayland/host/wayland_surface.cc:172] Server doesn't support zcr_alpha_compositing_v1.
+[17503:17503:0305/013244.345412:WARNING:ui/ozone/platform/wayland/host/wayland_surface.cc:187] Server doesn't support overlay_prioritizer.
+[17503:17503:0305/013244.345417:WARNING:ui/ozone/platform/wayland/host/wayland_surface.cc:202] Server doesn't support wp_content_type_v1
+[17503:17503:0305/013244.345421:WARNING:ui/ozone/platform/wayland/host/wayland_surface.cc:221] Server doesn't support zcr_color_management_surface.
+[17557:17557:0305/013244.362793:WARNING:ui/gl/angle_platform_impl.cc:47] renderergl_utils.cpp:2085 (GenerateCaps): Disabling GL_EXT_clip_cull_distance because only 8 clip distances, 0 cull distances and 0 combined clip/cull distances are supported by the driver.
+[17557:17557:0305/013244.371221:WARNING:sandbox/policy/linux/sandbox_linux.cc:414] InitializeSandbox() called with multiple threads in process gpu-process.
+[17503:17503:0305/013245.836915:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013245.929305:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013245.929739:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013246.030303:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013246.030338:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013246.100745:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/013246.107349:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17560:17579:0305/013248.937284:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 23
+[17560:17579:0305/013249.009464:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 35
+[17560:17579:0305/013249.019193:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 37
+[17560:17579:0305/013250.743277:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 79
+[17560:17579:0305/013250.772111:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 83
+[17560:17579:0305/013250.775304:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 81
+[17503:17503:0305/013250.791120:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013250.845833:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013250.846277:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013250.936063:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013250.936101:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013250.997979:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/013251.007925:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17560:17579:0305/013251.049913:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 85
+[17560:17579:0305/013251.049996:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 87
+[17627:20:0305/013251.761766:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17533:0305/013254.999490:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17533:0305/013316.097696:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17503:0305/013318.186747:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013318.247388:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013318.247926:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013318.362418:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013318.362458:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013318.408040:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013318.525817:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013347.594542:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013347.655451:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013347.655937:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013347.778450:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013347.778480:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013347.826756:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013354.870717:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17533:0305/013411.293281:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17503:0305/013426.850302:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013426.908404:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013426.908961:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013427.024554:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013427.024606:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013427.069468:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013427.188484:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013500.568466:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013500.629619:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013500.630225:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013500.745366:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013500.745401:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013500.787372:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013500.901729:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013526.220933:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013526.277444:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013526.277995:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013526.398570:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013526.398621:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013526.438811:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013526.574815:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17533:0305/013543.148306:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17503:0305/013553.977004:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013554.038264:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013554.038811:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013554.154296:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013554.154328:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013554.197173:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013554.320788:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013621.487612:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013621.568778:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013621.569557:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013621.670173:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013621.670204:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013621.742076:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013628.638468:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013650.754433:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013650.811818:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013650.812304:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013650.927327:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013650.927359:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013650.974388:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013651.083254:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013718.235604:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013718.293705:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013718.294327:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013718.409445:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013718.409474:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013718.460626:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013718.575430:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013755.230677:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013755.300514:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013755.300999:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013755.423212:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013755.423246:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013755.455811:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013755.576842:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013827.537290:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013827.594415:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013827.594877:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013827.708332:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013827.708363:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013827.747579:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013827.860756:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/013856.520341:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013856.579280:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013856.579728:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013856.699554:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013856.699586:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013856.738208:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013856.857145:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17533:0305/013909.588156:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17503:0305/013927.355525:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013927.432132:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013927.432647:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/013927.537264:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/013927.537296:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/013927.597048:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/013927.713788:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014002.940260:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014002.996652:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014002.997387:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014003.108465:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014003.108513:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014003.137273:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014003.147749:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014003.689667:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014028.400910:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014028.456257:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014028.456899:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014028.567659:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014028.567687:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014028.601613:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014028.610731:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014033.764843:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014056.428375:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014056.483051:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014056.483643:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014056.596325:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014056.596378:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014056.633937:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014056.644600:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014057.476755:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014125.862569:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014125.918141:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014125.918600:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014126.032441:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014126.032479:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014126.057524:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014126.067148:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014127.506763:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014135.535287:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (92.891s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17503:17503:0305/014206.498274:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014206.555431:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014206.555908:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014206.669323:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014206.669372:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014206.706440:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014206.711954:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014208.197423:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014239.423006:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014239.495406:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014239.495873:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014239.599591:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014239.599622:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014239.634404:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014239.644727:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014240.046618:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014307.303781:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014307.358066:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014307.358531:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014307.472926:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014307.472953:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014307.498014:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014307.508016:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014308.804380:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014335.615530:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014335.670604:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014335.671088:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014335.784397:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014335.784429:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014335.811460:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014335.820734:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014336.671299:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014402.546215:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014402.605362:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014402.605869:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014402.717424:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014402.717455:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014402.741839:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014402.752075:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014403.872055:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014431.114061:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014431.189230:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014431.189692:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014431.290477:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014431.290509:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014431.337376:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014431.348252:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014432.146798:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014457.658489:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014457.713567:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014457.714047:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014457.829496:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014457.829539:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014457.853570:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014457.862795:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014458.917958:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014524.790885:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014524.846035:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014524.846540:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014524.961536:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014524.961578:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014524.990372:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014525.000982:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014525.871030:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014551.228101:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014551.282125:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014551.282494:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014551.396577:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014551.396615:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014551.420397:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014551.430908:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014552.307101:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17533:0305/014557.461731:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[17503:17503:0305/014617.039334:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014617.094346:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014617.094785:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014617.209471:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014617.209524:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014617.235886:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014617.247164:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014618.131941:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014642.955408:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014643.008680:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014643.009225:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014643.125192:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014643.125229:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014643.146176:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014643.155394:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014644.462314:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014712.037090:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014712.094344:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014712.094819:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014712.207446:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014712.207484:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014712.235499:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014712.246199:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014713.089039:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014740.364041:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014740.417899:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014740.418375:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014740.533440:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014740.533472:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014740.557868:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014740.567920:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014741.798443:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014807.782085:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014807.838826:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014807.839277:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014807.952476:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014807.952513:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014807.980900:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014807.990860:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014809.128374:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014835.014973:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014835.068777:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014835.069278:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014835.183633:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014835.183672:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014835.203870:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014835.214455:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014836.753732:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014902.341366:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014902.398574:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014902.399013:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014902.515608:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014902.515642:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014902.540328:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014902.550876:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014903.374507:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/014911.017571:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (424.832s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17560:17579:0305/014911.573975:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 1
+[17503:17503:0305/014937.822680:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014937.880644:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014937.881124:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/014938.000395:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/014938.000424:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/014938.025772:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/014938.035425:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/014938.819465:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015004.874843:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015004.929458:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015004.929957:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015005.044647:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015005.044689:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015005.071097:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015005.080747:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015005.622815:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015030.100343:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015030.156363:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015030.157167:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015030.272536:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015030.272610:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015030.301078:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015030.311015:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015031.584755:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015056.665246:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015056.720810:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015056.721265:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015056.834437:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015056.834469:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015056.864351:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015056.874678:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015116.711283:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015124.195147:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015124.250153:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015124.250606:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015124.364582:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015124.364619:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015124.392138:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015124.402981:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015125.842685:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015153.625543:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015153.681858:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015153.682420:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015153.795542:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015153.795598:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015153.830864:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015153.841103:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015154.676027:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015220.888627:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015220.944662:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015220.945402:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015221.059505:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015221.059541:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015221.087584:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015221.097012:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015240.406762:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015249.018526:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015249.075622:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015249.076116:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015249.188584:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015249.188628:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015249.217170:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015249.224674:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015250.061724:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015317.089340:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015317.153920:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015317.154381:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015317.267422:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015317.267458:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015317.294153:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015317.303775:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015327.026600:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015346.546428:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015346.602218:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015346.602705:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015346.716630:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015346.716668:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015346.747647:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015346.758414:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015347.635739:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015400.644064:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (263.157s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17503:17503:0305/015426.784303:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015426.841754:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015426.842323:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015426.954543:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015426.954591:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015426.982034:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015426.987333:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015427.544214:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015457.653141:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015457.708025:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015457.708523:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015457.822536:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015457.822574:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015457.849314:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015457.856757:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015458.390807:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015526.117031:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015526.173130:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015526.173568:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015526.286477:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015526.286507:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015526.314783:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015526.322459:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015527.189274:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015551.519021:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015551.576270:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015551.576773:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015551.689594:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015551.689628:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015551.727233:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015551.736737:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015553.540807:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015620.242283:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015620.307173:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015620.307729:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015620.423434:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015620.423468:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015620.457908:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015620.467371:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015649.030558:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015649.085852:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015649.086391:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015649.201562:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015649.201601:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015649.234258:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015649.244717:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015659.064834:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17627:20:0305/015659.065207:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015709.146785:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (162.679s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17503:17503:0305/015739.437943:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015739.512750:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015739.513958:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015739.629281:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015739.629311:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015739.679542:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015739.686449:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015740.106072:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015807.976590:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015808.029883:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015808.030445:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015808.144508:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015808.144550:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015808.174372:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015808.184467:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015808.972627:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015834.214651:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015834.268224:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015834.268730:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015834.381595:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015834.381628:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015834.418862:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015834.425972:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015835.829740:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015901.651115:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015901.705980:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015901.706519:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015901.820513:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015901.820559:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015901.843599:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015901.854692:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015903.490055:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015928.513288:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015928.567341:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015928.567846:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015928.670509:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015928.670554:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015928.709585:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/015928.719457:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/015929.856688:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/015932.865195:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (113.792s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17503:17503:0305/015957.035337:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015957.095599:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015957.096207:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/015957.197379:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/015957.197417:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/015957.259979:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/015957.517236:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17560:17579:0305/020000.691624:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 101
+[17560:17579:0305/020000.691807:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 103
+[17503:17503:0305/020024.325960:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020024.384385:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020024.384891:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020024.486364:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020024.486417:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020024.545153:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020024.667725:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17654:19024:0305/020030.840011:WARNING:services/audio/sync_reader.cc:148] ASR: No room in socket buffer.: Pipe quebrado (32)
+[17503:17503:0305/020050.389361:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020050.455514:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020050.456067:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020050.560503:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020050.560531:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020050.613800:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020050.732713:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020118.866142:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020118.927163:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020118.927747:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020119.029278:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020119.029310:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020119.086245:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020119.210681:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020144.815924:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020144.876926:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020144.877423:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020144.984514:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020144.984557:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020145.037857:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020145.159556:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17560:17579:0305/020210.902756:WARNING:net/spdy/spdy_session.cc:2795] Received RST for invalid stream567
+[17503:17503:0305/020211.188449:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020211.261279:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020211.261700:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020211.351747:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020211.351777:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020211.427305:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020211.545739:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020238.124857:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020238.184326:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020238.184868:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020238.286317:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020238.286346:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020238.342288:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020238.460221:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020316.004404:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020316.062686:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020316.065100:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020316.165421:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020316.165453:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020316.223436:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020316.343712:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020353.234526:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020353.313413:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020353.314401:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020353.414176:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020353.414204:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020353.470998:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020353.582393:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020430.217972:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020430.286280:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020430.286852:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020430.389340:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020430.389385:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020430.452457:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020430.592882:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020455.263690:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020455.324552:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020455.325737:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020455.426349:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020455.426392:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020455.481952:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020455.597972:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020455.598530:INFO:CONSOLE:0] "Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner.", source: https://x.com/search?q=copilot%20lang%3Apt%20-filter%3Aretweets%20since%3A2023-10-01%20until%3A2023-10-02&f=live (0)
+[17503:17503:0305/020455.981989:INFO:CONSOLE:31] "Uncaught (in promise) NotAllowedError: Failed to execute 'prompt' on 'BeforeInstallPromptEvent': The prompt() method must be called with a user gesture", source: https://abs.twimg.com/responsive-web/client-web/main.1c95ab1a.js (31)
+[17503:17503:0305/020505.544838:INFO:CONSOLE:31] "Uncaught (in promise) Error: ApiError: https://x.com/i/api/2/badge_count/badge_count.json HTTP-0 codes:[1004]", source: https://abs.twimg.com/responsive-web/client-web/main.1c95ab1a.js (31)
+[17560:17579:0305/020505.707067:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 3407
+[17503:17503:0305/020523.467178:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020523.527220:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020523.527734:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020523.630293:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020523.630331:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020523.683299:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020530.045037:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020555.232107:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020555.300491:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020555.301050:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020555.405597:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020555.405633:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020555.456037:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020555.577872:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020623.467793:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020623.528442:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020623.528921:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020623.630442:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020623.630469:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020623.686142:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020630.600767:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020652.683941:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020652.742984:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020652.743527:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020652.846276:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020652.846313:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020652.901978:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020653.016721:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020723.058598:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020723.119168:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020723.119737:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020723.221351:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020723.221390:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020723.279153:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020730.443816:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020752.681318:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020752.761360:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020752.761784:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020752.851226:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020752.851255:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020752.919685:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020753.045603:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020819.263602:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020819.318891:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020819.319404:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020819.425512:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020819.425575:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020819.479576:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020819.595847:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020846.413242:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020846.476082:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020846.476537:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020846.578263:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020846.578292:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020846.632454:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020846.748454:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020848.040434:INFO:CONSOLE:31] "Uncaught (in promise) Error: ApiError: https://api.x.com/1.1/account/settings.json HTTP-503 codes:[1003]", source: https://abs.twimg.com/responsive-web/client-web/main.1c95ab1a.js (31)
+[17503:17503:0305/020914.113219:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020914.172430:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020914.172895:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020914.274403:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020914.274443:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020914.328488:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020914.450819:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/020941.829609:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020941.892141:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020941.892591:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/020941.993257:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/020941.993288:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/020942.056076:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/020949.208757:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021012.346758:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021012.407696:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021012.408196:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021012.513304:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021012.513332:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021012.572711:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021012.696989:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021037.743420:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021037.815314:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021037.815762:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021037.904507:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021037.904536:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021037.971075:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021038.092700:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021105.438356:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021105.494696:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021105.495138:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021105.599533:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021105.599587:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021105.654994:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021105.784268:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021131.993471:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021132.055059:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021132.055865:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021132.157226:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021132.157259:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021132.213486:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021132.344904:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021158.722456:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021158.780576:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021158.781170:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021158.886606:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021158.886639:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021158.936428:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021209.934871:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021225.723592:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021225.782838:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021225.783322:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021225.894556:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021225.894593:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021225.947402:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021226.103836:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021254.966146:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021255.024640:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021255.025206:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021255.133778:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021255.133822:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021255.182818:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021311.780575:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021321.945823:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021322.017689:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021322.018439:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021322.121192:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021322.121222:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021322.173514:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021322.290024:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021350.977933:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021351.037399:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021351.037932:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021351.141383:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021351.141421:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021351.190729:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021357.393747:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021419.011874:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021419.073578:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021419.074051:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021419.178238:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021419.178267:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021419.238229:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/021447.546871:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021447.607068:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021447.607583:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021447.711440:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021447.711470:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021447.761159:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021447.888789:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17627:20:0305/021447.951324:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021515.394022:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021515.453510:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021515.453981:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021515.556496:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021515.556574:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021515.611599:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021515.735315:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021542.343134:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021542.401084:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021542.401763:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021542.503321:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021542.503346:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021542.561415:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021542.682258:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021606.766888:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021606.826137:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021606.827619:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021606.931272:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021606.931315:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021606.983699:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021607.108897:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021634.803005:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021634.860586:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021634.861164:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021634.965273:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021634.965300:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021635.021193:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021635.368060:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021659.077779:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021659.140065:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021659.140758:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021659.244438:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021659.244478:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021659.295913:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021659.441428:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021725.949692:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021726.007356:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021726.007890:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021726.112755:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021726.112794:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021726.158601:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021726.502606:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021752.856107:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021752.936365:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021752.936723:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021753.032292:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021753.032324:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021753.100653:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021753.251406:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021817.366409:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021817.425884:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021817.426368:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021817.528357:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021817.528393:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021817.583051:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021817.932920:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021845.645152:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021845.706325:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021845.706807:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021845.812392:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021845.812418:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021845.859692:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021845.981033:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021912.466213:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021912.523194:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021912.523836:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021912.628432:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021912.628486:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021912.677999:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021913.033283:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/021938.072065:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021938.134071:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021938.134566:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/021938.237363:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/021938.237392:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/021938.301952:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/021938.438426:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022004.500828:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022004.564223:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022004.565066:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022004.671569:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022004.671622:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022004.728924:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022005.093171:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022030.063069:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022030.121513:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022030.122029:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022030.227315:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022030.227351:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022030.286940:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022056.028445:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022056.085668:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022056.086210:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022056.191489:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022056.191524:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022056.240479:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022056.358006:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17627:20:0305/022056.573503:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022123.001454:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022123.061987:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022123.062534:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022123.171771:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022123.171818:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022123.237313:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022123.369670:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022151.648601:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022151.707127:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022151.707730:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022151.810449:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022151.810476:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022151.865817:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022152.196185:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022217.667982:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022217.727829:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022217.728295:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022217.831293:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022217.831324:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022217.890876:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022245.719592:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022245.780958:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022245.781463:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022245.882208:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022245.882238:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022245.931357:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022246.086997:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17627:20:0305/022246.214142:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022314.400042:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022314.460907:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022314.461324:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022314.563257:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022314.563288:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022314.627541:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022339.747097:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022339.817745:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022339.818244:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022339.908792:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022339.908833:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022339.972592:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022340.095912:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17627:20:0305/022340.313642:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022407.112250:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022407.172400:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022407.173050:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022407.275306:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022407.275349:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022407.331293:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022407.454000:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17560:17579:0305/022414.273910:WARNING:net/spdy/spdy_session.cc:3074] Received HEADERS for invalid stream 5
+[17503:17503:0305/022434.612360:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022434.670784:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022434.671303:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022434.775870:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022434.775964:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022434.831056:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022445.114977:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022507.355625:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022507.418379:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022507.418866:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022507.521444:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022507.521487:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022507.581600:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022529.394756:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022533.633232:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022533.695081:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022533.695586:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022533.801439:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022533.801471:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022533.850676:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022533.977764:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022558.401358:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022558.478510:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022558.478931:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022558.567397:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022558.567428:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022558.654291:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022558.661310:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/022559.474538:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022625.694728:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022625.759252:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022625.759740:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022625.860481:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022625.860512:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022625.907526:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022625.918538:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/022626.770902:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022651.034370:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022651.087710:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022651.088190:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022651.190276:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022651.190314:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022651.226385:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17503:17503:0305/022651.237159:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17627:20:0305/022652.806600:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022702.102562:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (64.0155s) location=TabIcon@chrome/browser/ui/views/tabs/tab_icon.cc:95
+[17503:17503:0305/022717.948034:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022718.029969:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022718.030463:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022718.117221:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022718.117255:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022718.203878:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022718.327916:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022747.379168:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022747.442018:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022747.442628:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022747.544367:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022747.544397:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022747.607805:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022747.734753:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022816.665812:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022816.725833:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022816.726412:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022816.829401:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022816.829431:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022816.879188:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022816.996712:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022843.574118:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022843.633496:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022843.634016:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022843.737471:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022843.737608:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022843.793019:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022843.927628:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022910.414584:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022910.474084:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022910.474536:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022910.577214:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022910.577249:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022910.635442:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022910.982694:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
+[17503:17503:0305/022937.542757:INFO:CONSOLE:1] "Error", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022937.601633:INFO:CONSOLE:1] "WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022937.602138:INFO:CONSOLE:1] "Failed to create WebGPU Context Provider", source: https://abs.twimg.com/responsive-web/client-web/vendor.9874ea9a.js (1)
+[17503:17503:0305/022937.706356:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[17503:17503:0305/022937.706386:WARNING:chrome/browser/media/prefs/capture_device_ranking.h:255] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[17627:19:0305/022937.766392:INFO:third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc:924] Running WebRTC with a combined Network and Worker thread.
+[17627:20:0305/022937.896534:WARNING:third_party/webrtc/media/engine/webrtc_voice_engine.cc:805] Attempting to stop aecdump when no audio processing module is present
